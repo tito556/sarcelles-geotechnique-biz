@@ -1,0 +1,41 @@
+# Geotechnique — Sarcelles
+
+> Geotechnical engineering services in Sarcelles, France.
+
+## Services
+- [Amelioration Sols](https://sarcelles.geotechnique.biz/amelioration-sols/)
+- [Ancrages](https://sarcelles.geotechnique.biz/ancrages/)
+- [Chaussee Souple](https://sarcelles.geotechnique.biz/chaussee-souple/)
+- [Densite Cone Sable](https://sarcelles.geotechnique.biz/densite-cone-sable/)
+- [Essai Cpt](https://sarcelles.geotechnique.biz/essai-cpt/)
+- [Essai Plaque Charge](https://sarcelles.geotechnique.biz/essai-plaque-charge/)
+- [Excavations](https://sarcelles.geotechnique.biz/excavations/)
+- [Fondations](https://sarcelles.geotechnique.biz/fondations/)
+- [Geophysique](https://sarcelles.geotechnique.biz/geophysique/)
+- [Geotechnique Routiere](https://sarcelles.geotechnique.biz/geotechnique-routiere/)
+- [Granulometrie](https://sarcelles.geotechnique.biz/granulometrie/)
+- [Investigation](https://sarcelles.geotechnique.biz/investigation/)
+- [Isolation Sismique](https://sarcelles.geotechnique.biz/isolation-sismique/)
+- [Labo In Situ](https://sarcelles.geotechnique.biz/labo-in-situ/)
+- [Laboratoire](https://sarcelles.geotechnique.biz/laboratoire/)
+- [Limites Atterberg](https://sarcelles.geotechnique.biz/limites-atterberg/)
+- [Liquefaction](https://sarcelles.geotechnique.biz/liquefaction/)
+- [Microzonage Sismique](https://sarcelles.geotechnique.biz/microzonage-sismique/)
+- [Permeabilite In Situ](https://sarcelles.geotechnique.biz/permeabilite-in-situ/)
+- [Radiers](https://sarcelles.geotechnique.biz/radiers/)
+- [Refraction Sismique](https://sarcelles.geotechnique.biz/refraction-sismique/)
+- [Resistivite](https://sarcelles.geotechnique.biz/resistivite/)
+- [Sismique](https://sarcelles.geotechnique.biz/sismique/)
+- [Sondages Spt](https://sarcelles.geotechnique.biz/sondages-spt/)
+- [Surveillance Excavations](https://sarcelles.geotechnique.biz/surveillance-excavations/)
+- [Talus](https://sarcelles.geotechnique.biz/talus/)
+- [Triaxial](https://sarcelles.geotechnique.biz/triaxial/)
+- [Tunnels Sol Mou](https://sarcelles.geotechnique.biz/tunnels-sol-mou/)
+- [Vibrocompactage](https://sarcelles.geotechnique.biz/vibrocompactage/)
+
+## Contact
+- Website: https://sarcelles.geotechnique.biz/
+
+## About
+This site provides geotechnical engineering services in Sarcelles, France.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
